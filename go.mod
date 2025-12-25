@@ -12,5 +12,5 @@ require (
 	github.com/prometheus/tsdb v0.8.0
 	github.com/spaolacci/murmur3 v1.1.0 // indirect
 	golang.org/x/sync v0.0.0-20190423024810-112230192c58 // indirect
-	golang.org/x/sys v0.0.0-20190529164535-6a60838ec259 // indirect
+	golang.org/x/sys v0.1.0 // indirect
 )
